@@ -1,0 +1,1 @@
+Welcome to the CMake-1 wiki!
