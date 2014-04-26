@@ -11,6 +11,8 @@
 
 ## More advanced
 
+**WARNING: Everything beyond this point is likely to disappear or be altered in breaking ways. I'll update this again once this is no longer a pressing concern.**
+
 Additional functionality and helper functions are provided in the UseD module.
 To use it, add a line in your CMakeLists.txt:
 
