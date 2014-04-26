@@ -1,5 +1,7 @@
 ## Operating systems
 
+**WARNING: This information may be out-dated. I'll make this current again once things have stabilized.**
+
 ### Supported
 
 * Linux
