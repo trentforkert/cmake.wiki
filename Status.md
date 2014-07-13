@@ -47,6 +47,4 @@ Note carefully the [Potential Pitfalls](#potential-pitfalls).
 
 * 32 bit DMD on Windows doesn't get along with MSVC, thanks to optlink. I have no intention of working around that at this time
 * As hinted at above, I've only been testing 64-bit DMD on Windows. 32-bit ought to work, but OPTLINK problems are currently up to you
-* On Windows, Makefile generators get caught in infinite loops due to a bug in the path handling in my dependency tracking code. This will be fixed soon.
-* Ninja currently needs to be Ben's fork: <https://github.com/mathstuf/ninja/tree/dev/ldc-depfile-support>, since upstream Ninja has rejected his patches to support DMD-style dependency files. A fix for this is also in the works
-* Related to the above, Ninja will not work with older GDCs (such as GDC-4.6 on Ubuntu Raring), as that GDC doesn't support the -fmake-deps flag that Ninja currently needs. The fix for the previous pitfall will also fix this pitfall
+
