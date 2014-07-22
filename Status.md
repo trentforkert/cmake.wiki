@@ -39,9 +39,11 @@ Note carefully the [Potential Pitfalls](#potential-pitfalls).
 * Visual Studio / VisualD
 * Ninja
 
-### Not tested, assumed *not* working
+### Confirmed *not* working
 
-* XCode generator
+* XCode generator - will need someone to get Xcode to support D before I can start.
+  Michel Fortin's "D for Xcode" seems promising, but dead since 2011. OS X builds will have
+  to rely on Make/Ninja.
 
 ## Potential Pitfalls
 
