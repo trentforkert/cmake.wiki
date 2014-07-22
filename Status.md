@@ -10,9 +10,6 @@ Note carefully the [Potential Pitfalls](#potential-pitfalls).
 
 * Linux
 * Windows
-
-### Untested, but assumed working
-
 * OS X
 
 ## Compilers
@@ -24,8 +21,11 @@ Note carefully the [Potential Pitfalls](#potential-pitfalls).
   * gdc (>=2.055)
   * ldc (>=2.063.2)
 
-* Windows
+* Windows (8)
   * dmd (2.065.0) (64-bit)
+
+* OS X (10.9.4)
+ * dmd (2.065.0) (64-bit)
 
 ### Untested but assumed working
 
