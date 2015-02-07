@@ -1,6 +1,6 @@
 ## Info
 
-For all of the below, tests are conducted using (as yet unpublished) test system that allows me to hit many compiler/generator configurations in one go. They will be released on their own and ported to CMake's test framework soon. My tests cover basic standard D code compilation, some mixed C/D code compilation, referring to external libraries and functionality of UseD.
+For all of the below, tests are conducted using my (as yet unpublished) test system that allows me to hit many compiler/generator configurations in one go.
 
 Note carefully the [Potential Pitfalls](#potential-pitfalls).
 
@@ -47,6 +47,7 @@ Note carefully the [Potential Pitfalls](#potential-pitfalls).
 
 ## Potential Pitfalls
 
-* 32 bit DMD on Windows doesn't get along with MSVC, thanks to optlink. I have no intention of working around that at this time
-* As hinted at above, I've only been testing 64-bit DMD on Windows. 32-bit ought to work, but OPTLINK problems are currently up to you
+* ~~32 bit DMD on Windows doesn't get along with MSVC, thanks to optlink. I have no intention of working around that at this time~~
+* ~~As hinted at above, I've only been testing 64-bit DMD on Windows. 32-bit ought to work, but OPTLINK problems are currently up to you~~
+* There is now a `-m32coff` flag that you can specify for DMD: `cmake -DCMAKE_D_COMPILER="C:\path\to\dmd -m32coff"` should work. I have yet to test this functionality.
 
